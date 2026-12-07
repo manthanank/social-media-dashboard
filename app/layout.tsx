@@ -11,7 +11,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://social-media-dashboard-beta-ten.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://social-media-dashboard-app-cpeq.netlify.app"),
   title: "SocialPulse • GraphQL & Redis Multi-Channel Analytics Suite",
   description:
     "Cross-platform social media intelligence, engagement tracking, and post scheduler powered by Next.js 15, GraphQL, and Redis cache-aside.",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     title: "SocialPulse Enterprise Analytics",
     description: "Cross-platform social media intelligence powered by GraphQL and Redis.",
     type: "website",
-    url: "https://social-media-dashboard-beta-ten.vercel.app",
+    url: "https://social-media-dashboard-app-cpeq.netlify.app",
     siteName: "SocialPulse",
   },
   twitter: {

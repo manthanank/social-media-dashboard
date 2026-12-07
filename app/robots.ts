@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://social-media-dashboard-manthan.vercel.app/sitemap.xml",
+    sitemap: "https://social-media-dashboard-app-cpeq.netlify.app/sitemap.xml",
   };
 }
 
